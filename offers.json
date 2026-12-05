@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "offers": [
+    {
+      "id": "icici-hazel-kitchenware-2026",
+      "bankName": "ICICI Bank",
+      "merchant": "Hazel Kitchenware",
+      "eligibleCatalogIds": ["icici_amazon_pay", "icici_rubyx_amex", "icici_rubyx_visa", "icici_platinum_chip"],
+      "category": "ONLINE_SHOPPING",
+      "title": "10% off eligible kitchenware",
+      "description": "ICICI lists the promotion for its credit cards. Apply the code at checkout and check eligibility for your card and basket.",
+      "type": "INSTANT_DISCOUNT_PERCENT",
+      "discountPercent": 10,
+      "minimumSpendPaise": 99900,
+      "capPaise": 25000,
+      "promoCode": "ICICIHAZEL",
+      "startsOn": "2026-09-09",
+      "expiresOn": "2027-09-08",
+      "termsUrl": "https://www.icici.bank.in/campaigns/bonanza/index"
+    },
+    {
+      "id": "icici-surat-diamonds-2026",
+      "bankName": "ICICI Bank",
+      "merchant": "Surat Diamonds",
+      "eligibleCatalogIds": ["icici_amazon_pay", "icici_rubyx_amex", "icici_rubyx_visa", "icici_platinum_chip"],
+      "category": "ONLINE_SHOPPING",
+      "title": "?5,000 off eligible purchases",
+      "description": "ICICI lists the promotion for its credit cards. Apply the code at checkout and check eligibility for your card and basket.",
+      "type": "FLAT_DISCOUNT",
+      "flatDiscountPaise": 500000,
+      "minimumSpendPaise": 1500000,
+      "capPaise": 500000,
+      "promoCode": "ICICIBNK5000",
+      "startsOn": "2026-05-01",
+      "expiresOn": "2026-12-31",
+      "termsUrl": "https://www.icici.bank.in/campaigns/bonanza/index"
+    }
+  ]
+}
