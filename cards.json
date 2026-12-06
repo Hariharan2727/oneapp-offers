@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "builtInCards": [
+    {
+      "id": "icici_amazon_pay",
+      "bank": "ICICI Bank",
+      "name": "Amazon Pay Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "sbi_phonepe_select_black",
+      "bank": "SBI Card",
+      "name": "PhonePe SBI Card SELECT BLACK",
+      "networks": [
+        "RUPAY",
+        "VISA"
+      ]
+    },
+    {
+      "id": "hdfc_moneyback_plus",
+      "bank": "HDFC Bank",
+      "name": "MoneyBack+ Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "icici_rubyx_amex",
+      "bank": "ICICI Bank",
+      "name": "Rubyx Credit Card (American Express)",
+      "networks": [
+        "AMEX"
+      ]
+    },
+    {
+      "id": "icici_rubyx_visa",
+      "bank": "ICICI Bank",
+      "name": "Rubyx Credit Card (Visa)",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "icici_platinum_chip",
+      "bank": "ICICI Bank",
+      "name": "Platinum Chip Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    }
+  ],
+  "cards": []
+}
