@@ -34,6 +34,24 @@
       "startsOn": "2026-05-01",
       "expiresOn": "2026-12-31",
       "termsUrl": "https://www.icici.bank.in/campaigns/bonanza/index"
+    },
+    {
+      "id": "sbi-zepto-emi-dec-2026",
+      "bankName": "SBI Card",
+      "merchant": "Zepto",
+      "eligibleCatalogIds": [
+        "sbi_phonepe_select_black"
+      ],
+      "category": "ONLINE_SHOPPING",
+      "title": "5% instant discount on Zepto card EMI only",
+      "description": "Pay with PhonePe SBI Card SELECT BLACK (RuPay or Visa) via credit card EMI in the Zepto app on select products that display the offer. ₹3,000 minimum order and ₹4,000 maximum discount, once per card across categories. Excludes RuPay via UPI, cash or card on delivery, orders switched from cash on delivery to prepaid, gold and silver coins, and gift cards. Valid from noon on 2 December through 11:59 a.m. on 31 December 2026 India time. Returns that lower the order below the minimum reverse the discount.",
+      "type": "INSTANT_DISCOUNT_PERCENT",
+      "discountPercent": 5,
+      "minimumSpendPaise": 300000,
+      "capPaise": 400000,
+      "startsOn": "2026-12-02",
+      "expiresOn": "2026-12-31",
+      "termsUrl": "https://www.sbicard.com/en/personal/offer/zepto-2dec26.page"
     }
   ]
 }
