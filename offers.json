@@ -52,6 +52,24 @@
       "startsOn": "2026-12-02",
       "expiresOn": "2026-12-31",
       "termsUrl": "https://www.sbicard.com/en/personal/offer/zepto-2dec26.page"
+    },
+    {
+      "id": "sbi-flipkart-mobiles-emi-nov-dec-2026",
+      "bankName": "SBI Card",
+      "merchant": "Flipkart",
+      "eligibleCatalogIds": [
+        "sbi_phonepe_select_black"
+      ],
+      "category": "ONLINE_SHOPPING",
+      "title": "10% instant discount on select mobiles with card EMI",
+      "description": "Base discount for India residents using PhonePe SBI Card SELECT BLACK (Visa or RuPay) on the Flipkart website or app. Choose card EMI on an eligible mobile and check the product page before paying. RuPay via UPI is excluded. Spend at least ₹4,990. The base discount is capped at ₹750 per mobile EMI transaction and ₹1,000 per card. The campaign excluded 21–27 November. The base and bonus offers reset on 1 December. Separate spend-based bonuses may apply under the issuer terms. Merchant EMI interest and processing fees may apply. Full returns or cancellations remove eligibility. Partial cancellations are assessed on the net spend.",
+      "type": "INSTANT_DISCOUNT_PERCENT",
+      "discountPercent": 10,
+      "minimumSpendPaise": 499000,
+      "capPaise": 75000,
+      "startsOn": "2026-11-15",
+      "expiresOn": "2026-12-31",
+      "termsUrl": "https://www.sbicard.com/en/personal/offer/flipkart-nov26.page"
     }
   ]
 }
