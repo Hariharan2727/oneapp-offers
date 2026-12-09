@@ -49,6 +49,465 @@
       "networks": [
         "VISA"
       ]
+    },
+    {
+      "id": "hdfc_millennia",
+      "bank": "HDFC Bank",
+      "name": "Millennia Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "hdfc_regalia_gold",
+      "bank": "HDFC Bank",
+      "name": "Regalia Gold Credit Card",
+      "networks": [
+        "VISA",
+        "MASTERCARD"
+      ]
+    },
+    {
+      "id": "hdfc_infinia_metal",
+      "bank": "HDFC Bank",
+      "name": "Infinia Metal Edition Credit Card",
+      "networks": [
+        "VISA",
+        "MASTERCARD"
+      ]
+    },
+    {
+      "id": "hdfc_diners_club_black_metal",
+      "bank": "HDFC Bank",
+      "name": "Diners Club Black Metal Edition Credit Card",
+      "networks": [
+        "DINERS_CLUB"
+      ]
+    },
+    {
+      "id": "hdfc_diners_club_privilege",
+      "bank": "HDFC Bank",
+      "name": "Diners Club Privilege Credit Card",
+      "networks": [
+        "DINERS_CLUB"
+      ]
+    },
+    {
+      "id": "hdfc_swiggy",
+      "bank": "HDFC Bank",
+      "name": "Swiggy HDFC Bank Credit Card",
+      "networks": [
+        "MASTERCARD"
+      ]
+    },
+    {
+      "id": "hdfc_tata_neu_plus",
+      "bank": "HDFC Bank",
+      "name": "Tata Neu Plus HDFC Bank Credit Card",
+      "networks": [
+        "VISA",
+        "RUPAY"
+      ]
+    },
+    {
+      "id": "hdfc_tata_neu_infinity",
+      "bank": "HDFC Bank",
+      "name": "Tata Neu Infinity HDFC Bank Credit Card",
+      "networks": [
+        "VISA",
+        "RUPAY"
+      ]
+    },
+    {
+      "id": "hdfc_indianoil",
+      "bank": "HDFC Bank",
+      "name": "IndianOil HDFC Bank Credit Card",
+      "networks": [
+        "VISA",
+        "RUPAY"
+      ]
+    },
+    {
+      "id": "hdfc_freedom",
+      "bank": "HDFC Bank",
+      "name": "Freedom Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "sbi_cashback",
+      "bank": "SBI Card",
+      "name": "CASHBACK SBI Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "sbi_simplyclick",
+      "bank": "SBI Card",
+      "name": "SimplyCLICK SBI Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "sbi_simplysave",
+      "bank": "SBI Card",
+      "name": "SimplySAVE SBI Card",
+      "networks": [
+        "VISA",
+        "RUPAY"
+      ]
+    },
+    {
+      "id": "sbi_prime",
+      "bank": "SBI Card",
+      "name": "SBI Card PRIME",
+      "networks": [
+        "VISA",
+        "MASTERCARD",
+        "AMEX"
+      ]
+    },
+    {
+      "id": "sbi_elite",
+      "bank": "SBI Card",
+      "name": "SBI Card ELITE",
+      "networks": [
+        "VISA",
+        "MASTERCARD",
+        "AMEX"
+      ]
+    },
+    {
+      "id": "sbi_bpcl",
+      "bank": "SBI Card",
+      "name": "BPCL SBI Card",
+      "networks": [
+        "VISA",
+        "RUPAY"
+      ]
+    },
+    {
+      "id": "sbi_bpcl_octane",
+      "bank": "SBI Card",
+      "name": "BPCL SBI Card OCTANE",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "sbi_pulse",
+      "bank": "SBI Card",
+      "name": "SBI Card PULSE",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "sbi_irctc_premier",
+      "bank": "SBI Card",
+      "name": "IRCTC SBI Card Premier",
+      "networks": [
+        "VISA",
+        "RUPAY"
+      ]
+    },
+    {
+      "id": "icici_coral",
+      "bank": "ICICI Bank",
+      "name": "Coral Credit Card",
+      "networks": [
+        "VISA",
+        "MASTERCARD",
+        "RUPAY"
+      ]
+    },
+    {
+      "id": "icici_sapphiro",
+      "bank": "ICICI Bank",
+      "name": "Sapphiro Credit Card",
+      "networks": [
+        "VISA",
+        "MASTERCARD",
+        "AMEX"
+      ]
+    },
+    {
+      "id": "icici_emeralde",
+      "bank": "ICICI Bank",
+      "name": "Emeralde Credit Card",
+      "networks": [
+        "MASTERCARD",
+        "AMEX"
+      ]
+    },
+    {
+      "id": "icici_emeralde_private_metal",
+      "bank": "ICICI Bank",
+      "name": "Emeralde Private Metal Credit Card",
+      "networks": [
+        "MASTERCARD"
+      ]
+    },
+    {
+      "id": "icici_makemytrip",
+      "bank": "ICICI Bank",
+      "name": "MakeMyTrip ICICI Bank Credit Card",
+      "networks": [
+        "MASTERCARD",
+        "RUPAY"
+      ]
+    },
+    {
+      "id": "icici_hpcl_super_saver",
+      "bank": "ICICI Bank",
+      "name": "HPCL Super Saver Credit Card",
+      "networks": [
+        "VISA",
+        "RUPAY"
+      ]
+    },
+    {
+      "id": "icici_times_black",
+      "bank": "ICICI Bank",
+      "name": "Times Black ICICI Bank Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "axis_airtel",
+      "bank": "Axis Bank",
+      "name": "Airtel Axis Bank Credit Card",
+      "networks": [
+        "MASTERCARD"
+      ]
+    },
+    {
+      "id": "axis_ace",
+      "bank": "Axis Bank",
+      "name": "Axis Bank ACE Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "axis_flipkart",
+      "bank": "Axis Bank",
+      "name": "Flipkart Axis Bank Credit Card",
+      "networks": [
+        "VISA",
+        "MASTERCARD"
+      ]
+    },
+    {
+      "id": "axis_atlas",
+      "bank": "Axis Bank",
+      "name": "Axis Bank ATLAS Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "axis_magnus",
+      "bank": "Axis Bank",
+      "name": "Axis Bank Magnus Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "axis_neo",
+      "bank": "Axis Bank",
+      "name": "Axis Bank NEO Credit Card",
+      "networks": [
+        "VISA",
+        "MASTERCARD",
+        "RUPAY"
+      ]
+    },
+    {
+      "id": "axis_my_zone",
+      "bank": "Axis Bank",
+      "name": "Axis Bank MY ZONE Credit Card",
+      "networks": [
+        "VISA",
+        "MASTERCARD",
+        "RUPAY"
+      ]
+    },
+    {
+      "id": "axis_indianoil",
+      "bank": "Axis Bank",
+      "name": "IndianOil Axis Bank Credit Card",
+      "networks": [
+        "VISA",
+        "RUPAY"
+      ]
+    },
+    {
+      "id": "idfc_first_millennia",
+      "bank": "IDFC FIRST Bank",
+      "name": "FIRST Millennia Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "idfc_first_select",
+      "bank": "IDFC FIRST Bank",
+      "name": "FIRST Select Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "idfc_first_wealth",
+      "bank": "IDFC FIRST Bank",
+      "name": "FIRST Wealth Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "idfc_first_wow",
+      "bank": "IDFC FIRST Bank",
+      "name": "FIRST WOW! Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "idfc_first_mayura",
+      "bank": "IDFC FIRST Bank",
+      "name": "FIRST Mayura Credit Card",
+      "networks": [
+        "MASTERCARD"
+      ]
+    },
+    {
+      "id": "idfc_first_ashva",
+      "bank": "IDFC FIRST Bank",
+      "name": "FIRST Ashva Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "au_ixigo",
+      "bank": "AU Small Finance Bank",
+      "name": "ixigo AU Credit Card",
+      "networks": [
+        "VISA",
+        "RUPAY"
+      ]
+    },
+    {
+      "id": "au_lit",
+      "bank": "AU Small Finance Bank",
+      "name": "AU LIT Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "au_zenith_plus",
+      "bank": "AU Small Finance Bank",
+      "name": "AU Zenith+ Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "hsbc_live_plus",
+      "bank": "HSBC",
+      "name": "HSBC Live+ Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "hsbc_travelone",
+      "bank": "HSBC",
+      "name": "HSBC TravelOne Credit Card",
+      "networks": [
+        "MASTERCARD"
+      ]
+    },
+    {
+      "id": "hsbc_visa_platinum",
+      "bank": "HSBC",
+      "name": "HSBC Visa Platinum Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "indusind_legend",
+      "bank": "IndusInd Bank",
+      "name": "IndusInd Bank Legend Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "indusind_eazydiner",
+      "bank": "IndusInd Bank",
+      "name": "IndusInd Bank EazyDiner Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "kotak_811",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Kotak 811 Credit Card",
+      "networks": [
+        "VISA"
+      ]
+    },
+    {
+      "id": "kotak_myntra",
+      "bank": "Kotak Mahindra Bank",
+      "name": "Myntra Kotak Credit Card",
+      "networks": [
+        "MASTERCARD"
+      ]
+    },
+    {
+      "id": "federal_scapia",
+      "bank": "Federal Bank",
+      "name": "Scapia Federal Credit Card",
+      "networks": [
+        "VISA",
+        "RUPAY"
+      ]
+    },
+    {
+      "id": "amex_platinum_travel",
+      "bank": "American Express",
+      "name": "American Express Platinum Travel Credit Card",
+      "networks": [
+        "AMEX"
+      ]
+    },
+    {
+      "id": "amex_membership_rewards",
+      "bank": "American Express",
+      "name": "American Express Membership Rewards Credit Card",
+      "networks": [
+        "AMEX"
+      ]
+    },
+    {
+      "id": "amex_smartearn",
+      "bank": "American Express",
+      "name": "American Express SmartEarn Credit Card",
+      "networks": [
+        "AMEX"
+      ]
     }
   ],
   "cards": []
