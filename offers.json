@@ -5,7 +5,12 @@
       "id": "icici-hazel-kitchenware-2026",
       "bankName": "ICICI Bank",
       "merchant": "Hazel Kitchenware",
-      "eligibleCatalogIds": ["icici_amazon_pay", "icici_rubyx_amex", "icici_rubyx_visa", "icici_platinum_chip"],
+      "eligibleCatalogIds": [
+        "icici_amazon_pay",
+        "icici_rubyx_amex",
+        "icici_rubyx_visa",
+        "icici_platinum_chip"
+      ],
       "category": "ONLINE_SHOPPING",
       "title": "10% off eligible kitchenware",
       "description": "ICICI lists the promotion for its credit cards. Apply the code at checkout and check eligibility for your card and basket.",
@@ -22,7 +27,12 @@
       "id": "icici-surat-diamonds-2026",
       "bankName": "ICICI Bank",
       "merchant": "Surat Diamonds",
-      "eligibleCatalogIds": ["icici_amazon_pay", "icici_rubyx_amex", "icici_rubyx_visa", "icici_platinum_chip"],
+      "eligibleCatalogIds": [
+        "icici_amazon_pay",
+        "icici_rubyx_amex",
+        "icici_rubyx_visa",
+        "icici_platinum_chip"
+      ],
       "category": "ONLINE_SHOPPING",
       "title": "?5,000 off eligible purchases",
       "description": "ICICI lists the promotion for its credit cards. Apply the code at checkout and check eligibility for your card and basket.",
@@ -70,6 +80,100 @@
       "startsOn": "2026-11-15",
       "expiresOn": "2026-12-31",
       "termsUrl": "https://www.sbicard.com/en/personal/offer/flipkart-nov26.page"
+    },
+    {
+      "id": "sbi-flipkart-appliances-electronics-emi-nov-dec-2026",
+      "bankName": "SBI Card",
+      "merchant": "Flipkart",
+      "eligibleCatalogIds": [
+        "sbi_phonepe_select_black"
+      ],
+      "category": "ONLINE_SHOPPING",
+      "title": "10% instant discount on select appliances and electronics with card EMI",
+      "description": "India residents can use PhonePe SBI Card SELECT BLACK (Visa or RuPay) on the Flipkart website or app. Choose credit card EMI on eligible large appliances and electronics displaying the offer. Grocery and RuPay via UPI are excluded. The minimum is ₹4,990 and the base discount is capped at ₹1,000 per EMI transaction and per card across eligible categories. The campaign excluded 21–27 November and the base and bonus offers reset on 1 December. Separate spend-based bonuses may apply. Merchant EMI interest and processing fees apply. EMI reward points are forfeited. Full returns or cancellations void eligibility. Partial cancellations are assessed on net spend.",
+      "type": "INSTANT_DISCOUNT_PERCENT",
+      "discountPercent": 10,
+      "minimumSpendPaise": 499000,
+      "capPaise": 100000,
+      "startsOn": "2026-11-15",
+      "expiresOn": "2026-12-31",
+      "termsUrl": "https://www.sbicard.com/en/personal/offer/flipkart-nov26.page"
+    },
+    {
+      "id": "sbi-yatra-domestic-flights-1-passenger-emi-dec-2026",
+      "bankName": "SBI Card",
+      "merchant": "Yatra",
+      "eligibleCatalogIds": [
+        "sbi_phonepe_select_black"
+      ],
+      "category": "TRAVEL",
+      "title": "₹1,000 off a domestic flight for one passenger with card EMI",
+      "description": "Book for one passenger. The ₹5,000 minimum excludes meals, insurance, convenience fees and other ancillaries. India residents can use PhonePe SBI Card SELECT BLACK (Visa or RuPay) via credit card EMI on Yatra’s website, mobile site or app. RuPay via UPI is excluded. Use YRSBICEMI once per card per category during December. Full or partial cancellations void the discount.",
+      "type": "FLAT_DISCOUNT",
+      "flatDiscountPaise": 100000,
+      "minimumSpendPaise": 500000,
+      "capPaise": 100000,
+      "promoCode": "YRSBICEMI",
+      "startsOn": "2026-12-01",
+      "expiresOn": "2026-12-31",
+      "termsUrl": "https://www.sbicard.com/en/personal/offer/yatra-1dec26.page"
+    },
+    {
+      "id": "sbi-yatra-domestic-flights-3-plus-passengers-emi-dec-2026",
+      "bankName": "SBI Card",
+      "merchant": "Yatra",
+      "eligibleCatalogIds": [
+        "sbi_phonepe_select_black"
+      ],
+      "category": "TRAVEL",
+      "title": "₹3,000 off domestic flights for 3 or more passengers with card EMI",
+      "description": "Book for at least three passengers. The ₹5,000 minimum excludes meals, insurance, convenience fees and other ancillaries. India residents can use PhonePe SBI Card SELECT BLACK (Visa or RuPay) via credit card EMI on Yatra’s website, mobile site or app. RuPay via UPI is excluded. Use YRSBICEMI once per card per category during December. Full or partial cancellations void the discount.",
+      "type": "FLAT_DISCOUNT",
+      "flatDiscountPaise": 300000,
+      "minimumSpendPaise": 500000,
+      "capPaise": 300000,
+      "promoCode": "YRSBICEMI",
+      "startsOn": "2026-12-01",
+      "expiresOn": "2026-12-31",
+      "termsUrl": "https://www.sbicard.com/en/personal/offer/yatra-1dec26.page"
+    },
+    {
+      "id": "sbi-yatra-domestic-hotels-emi-dec-2026",
+      "bankName": "SBI Card",
+      "merchant": "Yatra",
+      "eligibleCatalogIds": [
+        "sbi_phonepe_select_black"
+      ],
+      "category": "TRAVEL",
+      "title": "₹2,000 off a domestic hotel booking for two guests with card EMI",
+      "description": "The offer table specifies two guests per booking and a ₹5,000 minimum. India residents can use PhonePe SBI Card SELECT BLACK (Visa or RuPay) via credit card EMI on Yatra’s website, mobile site or app. RuPay via UPI is excluded. Use YRSBICEMI once per card per category during December. Full or partial cancellations void the discount.",
+      "type": "FLAT_DISCOUNT",
+      "flatDiscountPaise": 200000,
+      "minimumSpendPaise": 500000,
+      "capPaise": 200000,
+      "promoCode": "YRSBICEMI",
+      "startsOn": "2026-12-01",
+      "expiresOn": "2026-12-31",
+      "termsUrl": "https://www.sbicard.com/en/personal/offer/yatra-1dec26.page"
+    },
+    {
+      "id": "sbi-yatra-international-flights-emi-dec-2026",
+      "bankName": "SBI Card",
+      "merchant": "Yatra",
+      "eligibleCatalogIds": [
+        "sbi_phonepe_select_black"
+      ],
+      "category": "TRAVEL",
+      "title": "8% off international flights with card EMI",
+      "description": "The ₹10,000 minimum excludes meals, insurance, convenience fees and other ancillaries. The discount is capped at ₹7,500. India residents can use PhonePe SBI Card SELECT BLACK (Visa or RuPay) via credit card EMI on Yatra’s website, mobile site or app. RuPay via UPI is excluded. Use YRSBICEMI once per card per category during December. Full or partial cancellations void the discount.",
+      "type": "INSTANT_DISCOUNT_PERCENT",
+      "discountPercent": 8,
+      "minimumSpendPaise": 1000000,
+      "capPaise": 750000,
+      "promoCode": "YRSBICEMI",
+      "startsOn": "2026-12-01",
+      "expiresOn": "2026-12-31",
+      "termsUrl": "https://www.sbicard.com/en/personal/offer/yatra-1dec26.page"
     }
   ]
 }
