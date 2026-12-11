@@ -1,0 +1,462 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-12-11",
+  "evaluationOrder": "APPLY_EXCLUSIONS_THEN_FIRST_MATCHING_RULE",
+  "coverage": "PUBLISHED_EARNING_RULES_FOR_ESTIMATION",
+  "cards": [
+    {
+      "catalogId": "icici_amazon_pay",
+      "sourceUrls": [
+        "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card/faqs"
+      ],
+      "unit": "AMAZON_PAY_BALANCE_PAISE",
+      "excludedCategories": [
+        "FUEL"
+      ],
+      "rules": [
+        {
+          "id": "amazon_digital_gift",
+          "match": {
+            "merchant": "AMAZON_IN",
+            "categories": [
+              "DIGITAL_PRODUCTS",
+              "GIFT_CARDS"
+            ]
+          },
+          "calculation": {
+            "type": "PERCENTAGE",
+            "rateBasisPoints": 200,
+            "rounding": "ISSUER_ROUNDING_UNVERIFIED"
+          }
+        },
+        {
+          "id": "amazon_prime",
+          "match": {
+            "merchant": "AMAZON_IN",
+            "eligibleRetail": true,
+            "prime": true
+          },
+          "calculation": {
+            "type": "PERCENTAGE",
+            "rateBasisPoints": 500,
+            "rounding": "ISSUER_ROUNDING_UNVERIFIED"
+          }
+        },
+        {
+          "id": "amazon_nonprime",
+          "match": {
+            "merchant": "AMAZON_IN",
+            "eligibleRetail": true,
+            "prime": false
+          },
+          "calculation": {
+            "type": "PERCENTAGE",
+            "rateBasisPoints": 300,
+            "rounding": "ISSUER_ROUNDING_UNVERIFIED"
+          }
+        },
+        {
+          "id": "amazon_pay_partner",
+          "match": {
+            "eligiblePartner": true,
+            "channel": "LOGIN_AND_PAY_WITH_AMAZON"
+          },
+          "calculation": {
+            "type": "PERCENTAGE",
+            "rateBasisPoints": 200,
+            "rounding": "ISSUER_ROUNDING_UNVERIFIED"
+          }
+        },
+        {
+          "id": "other_eligible",
+          "match": {
+            "outsideAmazon": true,
+            "eligibleRetail": true
+          },
+          "calculation": {
+            "type": "PERCENTAGE",
+            "rateBasisPoints": 100,
+            "rounding": "ISSUER_ROUNDING_UNVERIFIED"
+          }
+        }
+      ],
+      "notes": [
+        "Rates are estimates before issuer rounding. Check Amazon travel, bill payments and other special spend against issuer terms before applying a retail rule."
+      ]
+    },
+    {
+      "catalogId": "sbi_phonepe_select_black",
+      "sourceUrls": [
+        "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
+        "https://www.sbicard.com/lscs/v1/rsvnlt/nodeid/16197311228453450023#page=35",
+        "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/ekit-tncs/PhonePe-Black-pdf-27Apr2026.pdf"
+      ],
+      "effectiveFrom": "2026-07-01",
+      "unit": "SBI_REWARD_POINT",
+      "redemption": {
+        "method": "STATEMENT_CREDIT",
+        "valuePaisePerUnit": 100
+      },
+      "minimumTransactionPaise": 10000,
+      "periodDate": "POSTED_DATE",
+      "excludedCategories": [
+        "FUEL",
+        "WALLET_LOAD",
+        "RENT",
+        "GOVERNMENT",
+        "EDUCATION",
+        "TOLLS",
+        "GIFTS_AND_SOUVENIRS",
+        "JEWELLERY",
+        "CASH_ADVANCE",
+        "BALANCE_TRANSFER",
+        "FLEXIPAY",
+        "ENCASH",
+        "DIGITAL_GAMING"
+      ],
+      "excludedMatches": [
+        {
+          "channel": "NON_PHONEPE_UPI"
+        },
+        {
+          "channel": "OUTSIDE_PHONEPE",
+          "categories": [
+            "UTILITY",
+            "INSURANCE"
+          ]
+        }
+      ],
+      "rules": [
+        {
+          "id": "phonepe_scan_pay",
+          "match": {
+            "channel": "PHONEPE_SCAN_PAY",
+            "network": "RUPAY"
+          },
+          "calculation": {
+            "type": "SPEND_BLOCK",
+            "blockPaise": 10000,
+            "unitsPerBlock": 1,
+            "rounding": "ESTIMATED_FLOOR_PER_TRANSACTION"
+          },
+          "cap": {
+            "period": "CALENDAR_MONTH",
+            "units": 2000
+          }
+        },
+        {
+          "id": "phonepe_insurance",
+          "match": {
+            "channel": "PHONEPE_IN_APP",
+            "categories": [
+              "INSURANCE"
+            ]
+          },
+          "calculation": {
+            "type": "SPEND_BLOCK",
+            "blockPaise": 10000,
+            "unitsPerBlock": 10,
+            "rounding": "ESTIMATED_FLOOR_PER_TRANSACTION"
+          },
+          "cap": {
+            "period": "CALENDAR_MONTH",
+            "units": 500
+          }
+        },
+        {
+          "id": "phonepe_non_insurance",
+          "match": {
+            "channel": "PHONEPE_IN_APP",
+            "categories": [
+              "RECHARGE",
+              "UTILITY",
+              "BILL_PAYMENT",
+              "TRAVEL"
+            ]
+          },
+          "calculation": {
+            "type": "SPEND_BLOCK",
+            "blockPaise": 10000,
+            "unitsPerBlock": 10,
+            "rounding": "ESTIMATED_FLOOR_PER_TRANSACTION"
+          },
+          "cap": {
+            "period": "CALENDAR_MONTH",
+            "units": 1500
+          }
+        },
+        {
+          "id": "online",
+          "match": {
+            "channel": "ELIGIBLE_ONLINE_CARD_PAYMENT"
+          },
+          "calculation": {
+            "type": "SPEND_BLOCK",
+            "blockPaise": 10000,
+            "unitsPerBlock": 5,
+            "rounding": "ESTIMATED_FLOOR_PER_TRANSACTION"
+          },
+          "cap": {
+            "period": "CALENDAR_MONTH",
+            "units": 1000
+          }
+        },
+        {
+          "id": "other",
+          "match": {
+            "eligibleOtherSpend": true
+          },
+          "calculation": {
+            "type": "SPEND_BLOCK",
+            "blockPaise": 10000,
+            "unitsPerBlock": 1,
+            "rounding": "ESTIMATED_FLOOR_PER_TRANSACTION"
+          },
+          "cap": {
+            "period": "CALENDAR_MONTH",
+            "units": 2000
+          }
+        }
+      ],
+      "notes": [
+        "Complete-block rounding is a working estimate pending statement verification.",
+        "PhonePe Scan & Pay and other spend must share the other-spend cap for estimates."
+      ],
+      "sharedCaps": [
+        {
+          "period": "CALENDAR_MONTH",
+          "units": 2000,
+          "ruleIds": [
+            "phonepe_scan_pay",
+            "other"
+          ]
+        }
+      ]
+    },
+    {
+      "catalogId": "hdfc_moneyback_plus",
+      "sourceUrls": [
+        "https://www.hdfcbank.com/content/api/contentstream-id/723fb80a-2dde-42a3-9793-7ae1be57c87f/a932c3e5-ff6f-43e2-8722-cb84c2530399",
+        "https://www.hdfcbank.com/content/api/contentstream-id/723fb80a-2dde-42a3-9793-7ae1be57c87f/1256ebd5-a8e6-49d3-b4ba-54a93a0acb51"
+      ],
+      "unit": "HDFC_CASHPOINT",
+      "redemption": {
+        "method": "STATEMENT_CREDIT",
+        "maximumValuePaisePerUnit": 25
+      },
+      "minimumTransactionPaise": 15000,
+      "periodDate": "POSTED_DATE",
+      "excludedCategories": [
+        "FUEL",
+        "EMI",
+        "RENT",
+        "GOVERNMENT",
+        "WALLET_LOAD",
+        "GIFT_OR_PREPAID_CARD_LOAD",
+        "VOUCHER_PURCHASE",
+        "THIRD_PARTY_EDUCATION",
+        "CASH_ADVANCE",
+        "CARD_FEES",
+        "CARD_BILL_PAYMENT"
+      ],
+      "programCap": {
+        "period": "STATEMENT_CYCLE",
+        "units": 15000
+      },
+      "rules": [
+        {
+          "id": "eligible_merchants",
+          "match": {
+            "merchants": [
+              "AMAZON",
+              "BIGBASKET",
+              "FLIPKART",
+              "RELIANCE_SMART_SUPERSTORE",
+              "SWIGGY"
+            ],
+            "eligibleMerchantId": true,
+            "excludedChannels": [
+              "SMARTBUY",
+              "PAYZAPP"
+            ]
+          },
+          "calculation": {
+            "type": "SPEND_BLOCK",
+            "blockPaise": 15000,
+            "unitsPerBlock": 20,
+            "rounding": "FLOOR_PER_TRANSACTION"
+          },
+          "cap": {
+            "period": "CALENDAR_MONTH",
+            "units": 2500
+          }
+        },
+        {
+          "id": "other",
+          "match": {
+            "eligibleRetail": true
+          },
+          "calculation": {
+            "type": "SPEND_BLOCK",
+            "blockPaise": 15000,
+            "unitsPerBlock": 2,
+            "rounding": "FLOOR_PER_TRANSACTION"
+          }
+        }
+      ],
+      "notes": [
+        "Spending beyond the accelerated cap earns no CashPoints under that rule. Refunds can reverse posted CashPoints."
+      ]
+    },
+    {
+      "catalogId": "icici_rubyx_amex",
+      "sourceUrls": [
+        "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card"
+      ],
+      "unit": "ICICI_REWARD_POINT",
+      "rules": [
+        {
+          "id": "utility_insurance",
+          "match": {
+            "categories": [
+              "UTILITY",
+              "INSURANCE"
+            ]
+          },
+          "calculation": {
+            "type": "SPEND_BLOCK",
+            "blockPaise": 10000,
+            "unitsPerBlock": 1,
+            "rounding": "UNVERIFIED"
+          }
+        },
+        {
+          "id": "international",
+          "match": {
+            "location": "INTERNATIONAL"
+          },
+          "calculation": {
+            "type": "SPEND_BLOCK",
+            "blockPaise": 10000,
+            "unitsPerBlock": 4,
+            "rounding": "UNVERIFIED"
+          }
+        },
+        {
+          "id": "domestic",
+          "match": {
+            "location": "DOMESTIC"
+          },
+          "calculation": {
+            "type": "SPEND_BLOCK",
+            "blockPaise": 10000,
+            "unitsPerBlock": 2,
+            "rounding": "UNVERIFIED"
+          }
+        }
+      ],
+      "excludedCategories": [
+        "FUEL"
+      ],
+      "notes": [
+        "Legacy Amex variant uses the currently published Rubyx product rates as an estimate. Verify against the card statement. Value depends on redemption."
+      ]
+    },
+    {
+      "catalogId": "icici_rubyx_visa",
+      "sourceUrls": [
+        "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card"
+      ],
+      "unit": "ICICI_REWARD_POINT",
+      "rules": [
+        {
+          "id": "utility_insurance",
+          "match": {
+            "categories": [
+              "UTILITY",
+              "INSURANCE"
+            ]
+          },
+          "calculation": {
+            "type": "SPEND_BLOCK",
+            "blockPaise": 10000,
+            "unitsPerBlock": 1,
+            "rounding": "UNVERIFIED"
+          }
+        },
+        {
+          "id": "international",
+          "match": {
+            "location": "INTERNATIONAL"
+          },
+          "calculation": {
+            "type": "SPEND_BLOCK",
+            "blockPaise": 10000,
+            "unitsPerBlock": 4,
+            "rounding": "UNVERIFIED"
+          }
+        },
+        {
+          "id": "domestic",
+          "match": {
+            "location": "DOMESTIC"
+          },
+          "calculation": {
+            "type": "SPEND_BLOCK",
+            "blockPaise": 10000,
+            "unitsPerBlock": 2,
+            "rounding": "UNVERIFIED"
+          }
+        }
+      ],
+      "excludedCategories": [
+        "FUEL"
+      ],
+      "notes": [
+        "Value depends on redemption."
+      ]
+    },
+    {
+      "catalogId": "icici_platinum_chip",
+      "sourceUrls": [
+        "https://www.icici.bank.in/personal-banking/cards/credit-card/platinum-chip-credit-card"
+      ],
+      "unit": "ICICI_REWARD_POINT",
+      "rules": [
+        {
+          "id": "utility_insurance",
+          "match": {
+            "categories": [
+              "UTILITY",
+              "INSURANCE"
+            ]
+          },
+          "calculation": {
+            "type": "SPEND_BLOCK",
+            "blockPaise": 10000,
+            "unitsPerBlock": 1,
+            "rounding": "UNVERIFIED"
+          }
+        },
+        {
+          "id": "retail",
+          "match": {
+            "eligibleRetail": true
+          },
+          "calculation": {
+            "type": "SPEND_BLOCK",
+            "blockPaise": 10000,
+            "unitsPerBlock": 2,
+            "rounding": "UNVERIFIED"
+          }
+        }
+      ],
+      "excludedCategories": [
+        "FUEL"
+      ],
+      "notes": [
+        "Value depends on redemption."
+      ]
+    }
+  ]
+}
