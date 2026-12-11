@@ -236,15 +236,14 @@
     {
       "catalogId": "hdfc_moneyback_plus",
       "sourceUrls": [
-        "https://www.hdfcbank.com/content/api/contentstream-id/723fb80a-2dde-42a3-9793-7ae1be57c87f/a932c3e5-ff6f-43e2-8722-cb84c2530399",
-        "https://www.hdfcbank.com/content/api/contentstream-id/723fb80a-2dde-42a3-9793-7ae1be57c87f/1256ebd5-a8e6-49d3-b4ba-54a93a0acb51"
+        "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/moneyback-plus-credit-card/pdf/MBPlus-TnCs.pdf"
       ],
       "unit": "HDFC_CASHPOINT",
       "redemption": {
         "method": "STATEMENT_CREDIT",
         "maximumValuePaisePerUnit": 25
       },
-      "minimumTransactionPaise": 15000,
+      "minimumTransactionPaise": 20000,
       "periodDate": "POSTED_DATE",
       "excludedCategories": [
         "FUEL",
@@ -282,7 +281,7 @@
           },
           "calculation": {
             "type": "SPEND_BLOCK",
-            "blockPaise": 15000,
+            "blockPaise": 20000,
             "unitsPerBlock": 20,
             "rounding": "FLOOR_PER_TRANSACTION"
           },
@@ -298,7 +297,7 @@
           },
           "calculation": {
             "type": "SPEND_BLOCK",
-            "blockPaise": 15000,
+            "blockPaise": 20000,
             "unitsPerBlock": 2,
             "rounding": "FLOOR_PER_TRANSACTION"
           }
@@ -306,7 +305,8 @@
       ],
       "notes": [
         "Spending beyond the accelerated cap earns no CashPoints under that rule. Refunds can reverse posted CashPoints."
-      ]
+      ],
+      "effectiveFrom": "2026-05-15"
     },
     {
       "catalogId": "icici_rubyx_amex",
