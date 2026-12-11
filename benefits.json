@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-12-11",
+  "cards": [
+    {
+      "catalogId": "icici_amazon_pay",
+      "sourceUrls": [
+        "https://www.icici.bank.in/personal-banking/cards/credit-card/amazon-pay-credit-card/faqs"
+      ],
+      "benefits": [
+        {
+          "id": "fees",
+          "type": "STANDARD_FEES",
+          "joiningPaise": 0,
+          "annualPaise": 0
+        },
+        {
+          "id": "fuel_surcharge_waiver",
+          "type": "FUEL_SURCHARGE_WAIVER",
+          "rateBasisPoints": 100
+        }
+      ]
+    },
+    {
+      "catalogId": "sbi_phonepe_select_black",
+      "sourceUrls": [
+        "https://www.sbicard.com/en/personal/credit-cards/phonepe-sbi-card-select-black.html",
+        "https://www.sbicard.com/lscs/v1/rsvnlt/nodeid/16197311228453450023#page=35"
+      ],
+      "benefits": [
+        {
+          "id": "fuel_surcharge_waiver",
+          "type": "FUEL_SURCHARGE_WAIVER",
+          "rateBasisPoints": 100,
+          "transactionRangePaise": {
+            "minimum": 50000,
+            "maximum": 400000
+          },
+          "cap": {
+            "period": "STATEMENT_CYCLE",
+            "amountPaise": 25000
+          }
+        },
+        {
+          "id": "annual_travel_voucher",
+          "type": "SPEND_MILESTONE",
+          "minimumSpendPaise": 50000000,
+          "voucherValuePaise": 500000,
+          "period": "CARD_ANNIVERSARY_YEAR"
+        }
+      ]
+    },
+    {
+      "catalogId": "hdfc_moneyback_plus",
+      "sourceUrls": [
+        "https://www.hdfcbank.com/content/api/contentstream-id/723fb80a-2dde-42a3-9793-7ae1be57c87f/1256ebd5-a8e6-49d3-b4ba-54a93a0acb51"
+      ],
+      "benefits": [
+        {
+          "id": "quarterly_voucher",
+          "type": "SPEND_MILESTONE",
+          "minimumSpendPaise": 5000000,
+          "voucherValuePaise": 50000,
+          "period": "CALENDAR_QUARTER"
+        }
+      ]
+    },
+    {
+      "catalogId": "icici_rubyx_amex",
+      "sourceUrls": [
+        "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card"
+      ],
+      "benefits": [
+        {
+          "id": "fuel_surcharge_waiver",
+          "type": "FUEL_SURCHARGE_WAIVER",
+          "rateBasisPoints": 100,
+          "transactionRangePaise": {
+            "minimum": 40000,
+            "maximum": 400000
+          },
+          "verification": "PUBLISHED_PRODUCT_LEVEL_LEGACY_VARIANT_UNCONFIRMED"
+        },
+        {
+          "id": "annual_spend_points",
+          "type": "SPEND_MILESTONE",
+          "minimumSpendPaise": 30000000,
+          "rewardPoints": 3000,
+          "additionalSpendBlockPaise": 10000000,
+          "pointsPerAdditionalBlock": 1500,
+          "maximumAnnualPoints": 15000,
+          "verification": "PUBLISHED_PRODUCT_LEVEL_LEGACY_VARIANT_UNCONFIRMED"
+        },
+        {
+          "id": "domestic_lounge",
+          "type": "DOMESTIC_AIRPORT_LOUNGE",
+          "precedingSpendQuarterMinimumPaise": 7500000,
+          "verification": "PUBLISHED_PRODUCT_LEVEL_LEGACY_VARIANT_UNCONFIRMED"
+        }
+      ]
+    },
+    {
+      "catalogId": "icici_rubyx_visa",
+      "sourceUrls": [
+        "https://www.icici.bank.in/personal-banking/cards/credit-card/rubyx-credit-card"
+      ],
+      "benefits": [
+        {
+          "id": "fuel_surcharge_waiver",
+          "type": "FUEL_SURCHARGE_WAIVER",
+          "rateBasisPoints": 100,
+          "transactionRangePaise": {
+            "minimum": 40000,
+            "maximum": 400000
+          }
+        },
+        {
+          "id": "annual_spend_points",
+          "type": "SPEND_MILESTONE",
+          "minimumSpendPaise": 30000000,
+          "rewardPoints": 3000,
+          "additionalSpendBlockPaise": 10000000,
+          "pointsPerAdditionalBlock": 1500,
+          "maximumAnnualPoints": 15000
+        },
+        {
+          "id": "domestic_lounge",
+          "type": "DOMESTIC_AIRPORT_LOUNGE",
+          "precedingSpendQuarterMinimumPaise": 7500000
+        }
+      ]
+    },
+    {
+      "catalogId": "icici_platinum_chip",
+      "sourceUrls": [
+        "https://www.icici.bank.in/personal-banking/cards/credit-card/platinum-chip-credit-card"
+      ],
+      "benefits": [
+        {
+          "id": "fees",
+          "type": "STANDARD_FEES",
+          "joiningPaise": 0,
+          "annualPaise": 0
+        },
+        {
+          "id": "fuel_surcharge_waiver",
+          "type": "FUEL_SURCHARGE_WAIVER",
+          "rateBasisPoints": 100,
+          "transactionRangePaise": {
+            "minimum": 40000,
+            "maximum": 400000
+          },
+          "merchant": "HPCL"
+        }
+      ]
+    }
+  ]
+}
