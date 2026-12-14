@@ -490,6 +490,85 @@
       "startsOn": "2026-12-03",
       "expiresOn": "2026-12-18",
       "termsUrl": "https://www.sbicard.com/en/personal/offer/lulu-hypermarket-dec26.page"
+    },
+    {
+      "bankName": "SBI Card",
+      "eligibleCatalogIds": [
+        "sbi_phonepe_select_black",
+        "sbi_simplyclick",
+        "sbi_simplysave",
+        "sbi_prime",
+        "sbi_elite",
+        "sbi_bpcl",
+        "sbi_bpcl_octane",
+        "sbi_pulse",
+        "sbi_irctc_premier"
+      ],
+      "expiresOn": "2026-12-31",
+      "id": "sbi-amazon-home-kitchen-furniture-emi-nov-dec-2026",
+      "merchant": "Amazon India",
+      "category": "ONLINE_SHOPPING",
+      "title": "10% off select home, kitchen and furniture products with card EMI",
+      "description": "Shop eligible products in home, kitchen and furniture on Amazon.in or the Amazon app. Select SBI credit card EMI at checkout where available for your card and network. RuPay via UPI and later EMI conversions are excluded. The ₹1,000 base cap per card is shared across categories per reset. Base and bonus discounts reset on 1 December. Separate spend-based bonuses may apply. The combined campaign cap is ₹8,000 per card across categories. Merchant EMI interest and processing fees apply. EMI reward points are forfeited. Full returns or cancellations void eligibility. Partial cancellations are assessed on net spend. For legal residents of India with eligible SBI credit cards.",
+      "type": "INSTANT_DISCOUNT_PERCENT",
+      "discountPercent": 10,
+      "minimumSpendPaise": 500000,
+      "capPaise": 50000,
+      "startsOn": "2026-11-15",
+      "termsUrl": "https://www.sbicard.com/en/personal/offer/amazon-nov26.page"
+    },
+    {
+      "bankName": "SBI Card",
+      "eligibleCatalogIds": [
+        "sbi_phonepe_select_black",
+        "sbi_simplyclick",
+        "sbi_simplysave",
+        "sbi_prime",
+        "sbi_elite",
+        "sbi_bpcl",
+        "sbi_bpcl_octane",
+        "sbi_pulse",
+        "sbi_irctc_premier"
+      ],
+      "expiresOn": "2026-12-31",
+      "id": "sbi-amazon-other-categories-emi-nov-dec-2026",
+      "merchant": "Amazon India",
+      "category": "ONLINE_SHOPPING",
+      "title": "10% off select other categories products with card EMI",
+      "description": "Shop eligible products in other categories on Amazon.in or the Amazon app. Select SBI credit card EMI at checkout where available for your card and network. RuPay via UPI and later EMI conversions are excluded. The ₹1,000 base cap per card is shared across categories per reset. Base and bonus discounts reset on 1 December. Separate spend-based bonuses may apply. The combined campaign cap is ₹8,000 per card across categories. Merchant EMI interest and processing fees apply. EMI reward points are forfeited. Full returns or cancellations void eligibility. Partial cancellations are assessed on net spend. For legal residents of India with eligible SBI credit cards.",
+      "type": "INSTANT_DISCOUNT_PERCENT",
+      "discountPercent": 10,
+      "minimumSpendPaise": 500000,
+      "capPaise": 100000,
+      "startsOn": "2026-11-15",
+      "termsUrl": "https://www.sbicard.com/en/personal/offer/amazon-nov26.page"
+    },
+    {
+      "bankName": "SBI Card",
+      "eligibleCatalogIds": [
+        "sbi_phonepe_select_black",
+        "sbi_simplyclick",
+        "sbi_simplysave",
+        "sbi_prime",
+        "sbi_elite",
+        "sbi_bpcl",
+        "sbi_bpcl_octane",
+        "sbi_pulse",
+        "sbi_irctc_premier"
+      ],
+      "expiresOn": "2026-12-31",
+      "id": "sbi-abhibus-thursday-friday-oct-dec-2026",
+      "merchant": "AbhiBus",
+      "category": "TRAVEL",
+      "title": "₹200 off bus bookings on Thursdays and Fridays",
+      "description": "Book on the AbhiBus website or app on a Thursday or Friday. Use SBICAB and pay directly with an eligible SBI credit card. RuPay via UPI and government SRTC bookings are excluded. Valid once per card per month for legal residents of India with a valid card in good standing. Other offers cannot be combined. Reward points are forfeited. Full cancellations void eligibility and partial cancellations are assessed on net spend.",
+      "type": "FLAT_DISCOUNT",
+      "flatDiscountPaise": 20000,
+      "minimumSpendPaise": 200000,
+      "capPaise": 20000,
+      "promoCode": "SBICAB",
+      "startsOn": "2026-10-30",
+      "termsUrl": "https://www.sbicard.com/en/personal/offer/abhibus-2nov26.page"
     }
   ]
 }
