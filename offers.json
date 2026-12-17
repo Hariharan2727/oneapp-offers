@@ -561,7 +561,7 @@
       "merchant": "AbhiBus",
       "category": "TRAVEL",
       "title": "₹200 off bus bookings on Thursdays and Fridays",
-      "description": "Book on the AbhiBus website or app on a Thursday or Friday. Use SBICAB and pay directly with an eligible SBI credit card. RuPay via UPI and government SRTC bookings are excluded. Valid once per card per month for legal residents of India with a valid card in good standing. Other offers cannot be combined. Reward points are forfeited. Full cancellations void eligibility and partial cancellations are assessed on net spend.",
+      "description": "Book on AbhiBus’s site or app on Thursdays or Fridays with SBICAB and pay directly by card. SBI/Tata corporate, Flipkart SBI, SBI Paytm and CASHBACK SBI cards are excluded, as are RuPay via UPI and government SRTC bookings. Available once per card per month to legal residents of India with a valid card in good standing. Discounts cannot be combined. Rewards are forfeited. Full cancellations void the offer, and partial cancellations count only net eligible spend.",
       "type": "FLAT_DISCOUNT",
       "flatDiscountPaise": 20000,
       "minimumSpendPaise": 200000,
