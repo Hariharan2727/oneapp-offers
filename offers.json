@@ -309,6 +309,32 @@
       "promoCode": "SBICAB",
       "startsOn": "2026-10-30",
       "termsUrl": "https://www.sbicard.com/en/personal/offer/abhibus-2nov26.page"
+    },
+    {
+      "id": "sbi-mobile-centre-emi-dec-2026",
+      "bankName": "SBI Card",
+      "merchant": "Mobile Centre",
+      "eligibleCatalogIds": [
+        "sbi_phonepe_select_black",
+        "sbi_simplyclick",
+        "sbi_simplysave",
+        "sbi_prime",
+        "sbi_elite",
+        "sbi_bpcl",
+        "sbi_bpcl_octane",
+        "sbi_pulse",
+        "sbi_irctc_premier"
+      ],
+      "category": "ONLINE_SHOPPING",
+      "title": "4% instant discount in store with eligible card EMI",
+      "description": "Only at participating Mobile Centre outlets listed by SBI Card, using the store’s Pine Labs POS terminal. Choose bank or brand merchant EMI of at least six months at checkout, where available for your card and network. This entry covers the EMI discount only, once per card, with a ₹20,000 minimum and ₹3,500 EMI cap. The total cap across EMI and full-swipe discounts is ₹5,000 per card. For legal residents of India who received the campaign communication from SBI Card or Mobile Centre and have no payments more than 30 days overdue. Excludes corporate, Paytm SBI, Eternal SBI, CASHBACK SBI and RuPay via UPI. Interest and processing fees apply and rewards earned on eligible transactions are forfeited. Full cancellations or returns void eligibility. Partial cancellations count only the net eligible spend.",
+      "type": "INSTANT_DISCOUNT_PERCENT",
+      "discountPercent": 4,
+      "minimumSpendPaise": 2000000,
+      "capPaise": 350000,
+      "startsOn": "2026-12-17",
+      "expiresOn": "2026-12-31",
+      "termsUrl": "https://www.sbicard.com/en/personal/offer/mobile-centre-5nov26.page"
     }
   ]
 }
