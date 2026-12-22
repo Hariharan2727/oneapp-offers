@@ -138,7 +138,7 @@
         "sbi_pulse",
         "sbi_irctc_premier"
       ],
-      "category": "TRAVEL",
+      "category": "FLIGHTS",
       "title": "₹1,000 off a domestic flight for one passenger with card EMI",
       "description": "One passenger only. ₹5,000 minimum excluding meals, insurance, convenience fees and other extras. Use YRSBICEMI with SBI card EMI at Yatra checkout, once per card per category in December. No RuPay UPI or later conversion. Full or partial cancellations void the discount. See SBI terms.",
       "type": "FLAT_DISCOUNT",
@@ -165,7 +165,7 @@
         "sbi_pulse",
         "sbi_irctc_premier"
       ],
-      "category": "TRAVEL",
+      "category": "FLIGHTS",
       "title": "₹3,000 off domestic flights for 3 or more passengers with card EMI",
       "description": "Three or more passengers only. ₹5,000 minimum excluding meals, insurance, convenience fees and other extras. Use YRSBICEMI with SBI card EMI at Yatra checkout, once per card per category in December. No RuPay UPI or later conversion. Full or partial cancellations void the discount. See SBI terms.",
       "type": "FLAT_DISCOUNT",
@@ -192,7 +192,7 @@
         "sbi_pulse",
         "sbi_irctc_premier"
       ],
-      "category": "TRAVEL",
+      "category": "HOTELS",
       "title": "₹2,000 off a domestic hotel booking for two guests with card EMI",
       "description": "Two guests per booking, ₹5,000 minimum. Use YRSBICEMI with SBI card EMI at Yatra checkout, once per card per category in December. No RuPay UPI or later conversion. Full or partial cancellations void the discount. See SBI terms.",
       "type": "FLAT_DISCOUNT",
@@ -219,7 +219,7 @@
         "sbi_pulse",
         "sbi_irctc_premier"
       ],
-      "category": "TRAVEL",
+      "category": "FLIGHTS",
       "title": "8% off international flights with card EMI",
       "description": "₹10,000 minimum excluding meals, insurance, convenience fees and other extras; ₹7,500 cap. Use YRSBICEMI with SBI card EMI at Yatra checkout, once per card per category in December. No RuPay UPI or later conversion. Full or partial cancellations void the discount. See SBI terms.",
       "type": "INSTANT_DISCOUNT_PERCENT",
@@ -299,7 +299,7 @@
       "expiresOn": "2026-12-31",
       "id": "sbi-abhibus-thursday-friday-oct-dec-2026",
       "merchant": "AbhiBus",
-      "category": "TRAVEL",
+      "category": "GENERAL",
       "title": "₹200 off bus bookings on Thursdays and Fridays",
       "description": "Book Thu/Fri on AbhiBus with SBICAB; pay directly by SBI card. Once per card/month. No RuPay UPI, government SRTC or stacking. SBI/Tata corporate, Flipkart, Paytm and CASHBACK SBI cards excluded. Rewards forfeited; cancellations affect eligibility. See SBI terms.",
       "type": "FLAT_DISCOUNT",
